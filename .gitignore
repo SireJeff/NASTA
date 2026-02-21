@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.json
+*.xlsx
+telegram_bots/ELYAS 5.xlsx
+telegram_bots/received_users.txt

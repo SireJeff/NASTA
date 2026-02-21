@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+requests
+pandas
+schedule
+gspread
+google-api-python-client
+openpyxl
