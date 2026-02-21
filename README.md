@@ -1,3 +1,5 @@
+![Nasta Banner](assets/Nasta_Banner.jpeg)
+
 # Project NASTA & Bots
 
 This repository contains a collection of Python tools for NASA data analysis and Telegram bot automation.
